@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-label="Mamata Poudel">
+<rect width="1200" height="460" rx="18" fill="#1F3A34"/>
+<path d="M880 460V230a130 130 0 0 1 260 0V460Z" fill="#E9B7B9"/>
+<path d="M925 460V240a85 85 0 0 1 170 0V460Z" fill="#A8475F"/>
+<circle cx="1010" cy="250" r="40" fill="#F6F4EF"/>
+<text x="72" y="190" font-family="Georgia, 'Times New Roman', serif" font-size="100" fill="#F6F4EF">Mamata Poudel</text>
+<text x="76" y="256" font-family="Georgia, 'Times New Roman', serif" font-size="37" font-style="italic" fill="#EDBFC1">Making machines think and people feel.</text>
+<text x="76" y="352" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" fill="#D5DED8">Computer engineering student and writer</text>
+<text x="76" y="390" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" fill="#D5DED8">Kathmandu, Nepal</text>
+</svg>

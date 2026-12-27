@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" role="img" aria-label="Smart Campus">
+<rect x="1" y="1" width="1198" height="288" rx="18" fill="#A8475F" stroke="#A8475F" stroke-width="2"/>
+<text x="44" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="43" fill="#F6F4EF">Smart Campus</text>
+<text x="44" y="138" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" fill="#FBE9EA">A college web app with separate dashboards for students, teachers</text>
+<text x="44" y="176" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" fill="#FBE9EA">and admins, covering attendance, results and fees.</text>
+<text x="44" y="248" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#FFFFFF">Python, Django, PostgreSQL</text>
+</svg>
