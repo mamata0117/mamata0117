@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" width="100%" alt="Mamata Poudel. Making machines think and people feel. Computer engineering student and writer, Kathmandu, Nepal.">
+<img src="./assets/assets/hero.svg" width="100%" alt="Mamata Poudel. Making machines think and people feel. Computer engineering student and writer, Kathmandu, Nepal.">
 
 <p align="center">
   <a href="https://mamata.me"><b>Portfolio</b></a> &nbsp;·&nbsp;
@@ -8,13 +8,13 @@
 
 ## Selected work
 
-<a href="https://github.com/mamata0117/SmartCampusManagementSystem"><img src="./assets/smart-campus.svg" width="100%" alt="Smart Campus: college web app with dashboards for students, teachers and admins. Python, Django, PostgreSQL."></a>
+<a href="https://github.com/mamata0117/SmartCampusManagementSystem"><img src="./assets/assets/smart-campus.svg" width="100%" alt="Smart Campus: college web app with dashboards for students, teachers and admins. Python, Django, PostgreSQL."></a>
 
 <p align="center">
-<a href="https://github.com/mamata0117/TheLastBell"><img src="./assets/last-bell.svg" width="49%" alt="The Last Bell: horror mystery game about disappearances at a school. Ren'Py, Python."></a>
-<a href="https://github.com/mamata0117/VehicleRentalSystem"><img src="./assets/vehicle-rental.svg" width="49%" alt="Vehicle Rental: book vehicles, assign drivers and manage a fleet. C++."></a>
-<a href="https://github.com/mamata0117/PasswordStrengthChecker-"><img src="./assets/password-checker.svg" width="49%" alt="Password Checker: rates a password, suggests fixes and generates strong ones. Python."></a>
-<a href="https://github.com/mamata0117/PythonProjects"><img src="./assets/python-projects.svg" width="49%" alt="Python Projects: small terminal games and tools. Python."></a>
+<a href="https://github.com/mamata0117/TheLastBell"><img src="./assets/assets/last-bell.svg" width="49%" alt="The Last Bell: horror mystery game about disappearances at a school. Ren'Py, Python."></a>
+<a href="https://github.com/mamata0117/VehicleRentalSystem"><img src="./assets/assets/vehicle-rental.svg" width="49%" alt="Vehicle Rental: book vehicles, assign drivers and manage a fleet. C++."></a>
+<a href="https://github.com/mamata0117/PasswordStrengthChecker-"><img src="./assets/assets/password-checker.svg" width="49%" alt="Password Checker: rates a password, suggests fixes and generates strong ones. Python."></a>
+<a href="https://github.com/mamata0117/PythonProjects"><img src="./assets/assets/python-projects.svg" width="49%" alt="Python Projects: small terminal games and tools. Python."></a>
 </p>
 
 ## About
