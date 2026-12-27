@@ -1,26 +1,64 @@
-<img src="./assets/assets/hero.svg" width="100%" alt="Mamata Poudel. Making machines think and people feel. Computer engineering student and writer, Kathmandu, Nepal.">
+<h1 align="center">Mamata Poudel</h1>
 
 <p align="center">
-  <a href="https://mamata.me"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://medium.com/@InsideTheAtmosphere"><b>Writing</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/mamata0117?tab=repositories"><b>All projects</b></a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=600&size=24&duration=3500&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Computer+Engineering+Student;Python+and+C%2B%2B+Programmer;Writer+of+Stories+and+Poetry" alt="Computer engineering student, Python and C++ programmer, writer"/>
 </p>
 
-## Selected work
-
-<a href="https://github.com/mamata0117/SmartCampusManagementSystem"><img src="./assets/assets/smart-campus.svg" width="100%" alt="Smart Campus: college web app with dashboards for students, teachers and admins. Python, Django, PostgreSQL."></a>
+<p align="center"><i>Making machines think and people feel.</i></p>
 
 <p align="center">
-<a href="https://github.com/mamata0117/TheLastBell"><img src="./assets/assets/last-bell.svg" width="49%" alt="The Last Bell: horror mystery game about disappearances at a school. Ren'Py, Python."></a>
-<a href="https://github.com/mamata0117/VehicleRentalSystem"><img src="./assets/assets/vehicle-rental.svg" width="49%" alt="Vehicle Rental: book vehicles, assign drivers and manage a fleet. C++."></a>
-<a href="https://github.com/mamata0117/PasswordStrengthChecker-"><img src="./assets/assets/password-checker.svg" width="49%" alt="Password Checker: rates a password, suggests fixes and generates strong ones. Python."></a>
-<a href="https://github.com/mamata0117/PythonProjects"><img src="./assets/assets/python-projects.svg" width="49%" alt="Python Projects: small terminal games and tools. Python."></a>
+  <a href="https://mamata.me"><img src="https://img.shields.io/badge/Portfolio-0D1B2A?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://medium.com/@InsideTheAtmosphere"><img src="https://img.shields.io/badge/Medium-1B4965?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="https://github.com/mamata0117?tab=repositories"><img src="https://img.shields.io/badge/All_Projects-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="All projects"/></a>
 </p>
 
-## About
+<br>
 
-I study computer engineering at Khwopa Engineering College. I like building things people can use, and I write stories, poetry and articles.
+<h3 align="center">Featured Projects</h3>
 
-**Now:** building The Last Bell and a doctor appointment system for my web development course.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/mamata0117/SmartCampusManagementSystem">Smart Campus</a></h4>
+<p>College web app with separate dashboards for students, teachers and admins.</p>
+<img src="https://img.shields.io/badge/Python-1B4965?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/Django-1B4965?style=flat-square" alt="Django"/> <img src="https://img.shields.io/badge/PostgreSQL-1B4965?style=flat-square" alt="PostgreSQL"/>
+</td>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/mamata0117/TheLastBell">The Last Bell</a></h4>
+<p>Horror mystery game about disappearances at a school. In progress.</p>
+<img src="https://img.shields.io/badge/Ren'Py-1B4965?style=flat-square" alt="Ren'Py"/> <img src="https://img.shields.io/badge/Python-1B4965?style=flat-square" alt="Python"/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/mamata0117/VehicleRentalSystem">Vehicle Rental System</a></h4>
+<p>Console program to book vehicles, assign drivers and manage a fleet.</p>
+<img src="https://img.shields.io/badge/C%2B%2B-1B4965?style=flat-square" alt="C++"/>
+</td>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/mamata0117/PasswordStrengthChecker-">Password Strength Checker</a></h4>
+<p>Rates a password, suggests fixes and generates strong ones.</p>
+<img src="https://img.shields.io/badge/Python-1B4965?style=flat-square" alt="Python"/>
+</td>
+</tr>
+</table>
 
-**Tools:** Python, C, C++, HTML, CSS, Django, PostgreSQL, Git, Canva
+<br>
+
+<h3 align="center">Tech Stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,django,postgres,git,vscode&theme=dark" alt="Python, C, C++, HTML, CSS, Django, PostgreSQL, Git, VS Code"/>
+</p>
+
+<br>
+
+<h3 align="center">GitHub Activity</h3>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mamata0117&hide_border=true&border_radius=14&background=0D1B2A&ring=2F81F7&fire=62B6F7&currStreakLabel=62B6F7&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=BEE3F8&dates=8FA9BF&stroke=1B4965" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mamata0117&bg_color=0D1B2A&color=BEE3F8&line=2F81F7&point=FFFFFF&area=true&area_color=2F81F7&hide_border=true&radius=14" alt="GitHub contribution graph"/>
+</p>
